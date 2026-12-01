@@ -1,4 +1,4 @@
-# 🐍 Proyecto 3: Katas de Python
+# Proyecto 3: Katas de Python
 
 Repositorio con la resolución de las **40 katas de Python** propuestas en el Proyecto 3 de *thePower Education*. Todo el código está organizado en un único archivo (`Katas.py`), estructurado en 40 funciones independientes (`Ejercicio1()` a `Ejercicio40()`), cada una con su enunciado correspondiente.
 
