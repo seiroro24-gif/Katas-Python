@@ -18,7 +18,7 @@ El programa incluye un selector interactivo en consola que permite ejecutar cada
 1. Clona el repositorio y entra en la carpeta del proyecto:
 
    ```bash
-   git clone https://github.com/seiroro24-gif/katas-python.git
+   git clone https://github.com/seiroro24-gif/Katas-Python.git
    cd katas-python
    ```
 
